@@ -50,7 +50,7 @@ class ScheduleSource:
 
     def trains(self, now=None):
         now = time.time() if now is None else now
-        if self.cache[1] is not None and now - self.cache[0] < 3:
+        if self.cache[1] is not None and abs(now - self.cache[0]) < 3:
             return self.cache[1]
         off = vienna_offset(now)
         local = now + off

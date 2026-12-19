@@ -54,13 +54,13 @@ Straßenbahn, eher schlechter (Straßenverkehr).
 
 Vierter Modus im Umschalter (`/#sbahn`). Für die S-Bahn gibt es keine offene Echtzeit-Schnittstelle, die Wiener Linien führen S1–S80
 mit `Realtime=0`, und die ÖBB bieten über data.oebb.at nur Fahrplandaten. Die Positionen kommen deshalb **ausschließlich aus dem
-ÖBB-Fahrplan** (GTFS, 10 Linien S1, S2, S3, S4, S7, S40, S45, S50, S60, S80, 3189 Fahrten). Verspätungen, Ausfälle und Umleitungen
+ÖBB-Fahrplan** (GTFS, 10 Linien S1, S2, S3, S4, S7, S40, S45, S50, S60, S80, 2437 Fahrten). Verspätungen, Ausfälle und Umleitungen
 sieht man nicht. Die Markierungen sind hohl und gestrichelt, in der Statuszeile steht „nur Fahrplan, keine Echtzeit“.
 Der Server rechnet die Positionen bei jeder Abfrage aus dem Fahrplan (`backend/schedule.py`), es wird nichts bei den Wiener Linien
 oder ÖBB abgefragt. Bei Linien mit Abzweigen (z. B. S2, S1 nach Marchegg) liegt nur die längste Strecke als Geometrie vor, Fahrten
 auf den anderen Ästen verschwinden an der Abzweigung.
 
-Der Fahrplan gilt bis **12.12.2026**; danach muss er neu gebaut werden. Der Download braucht die Bestätigung der ÖBB-Nutzungsbedingungen
+Der Fahrplan (Fahrplanperiode 2026/27) gilt bis **11.12.2027**; danach muss er neu gebaut werden. Der Download braucht die Bestätigung der ÖBB-Nutzungsbedingungen
 im Portal (https://data.oebb.at/de/datensaetze~soll-fahrplan-gtfs~), deshalb gibt es dafür kein automatisches Setup:
 
 ```bash
